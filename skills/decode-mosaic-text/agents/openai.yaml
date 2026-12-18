@@ -1,0 +1,4 @@
+interface:
+  display_name: "马赛克文字辨读 · Mosaic Text"
+  short_description: "辨读中英文截图中的马赛克文字，比较候选句和实际色块，标出歧义"
+  default_prompt: "用 $decode-mosaic-text 逐行检验这张截图中的文字候选，保留原文大小写、空格和标点。"
